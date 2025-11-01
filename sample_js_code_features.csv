@@ -1,0 +1,101 @@
+label,label_num,code,num_chars,num_lines,comment_density,avg_var_length,num_generic_vars,repeated_patterns,num_functions,num_console_logs,avg_line_length
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,"const mapIds = (items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});",82,1,0.0,3.5714285714285716,0,1,0,0,82.0
+human,0,"var arr = [1,2,3]; arr.forEach(function(n){ console.log(n); });",63,1,0.0,4.0,4,0,1,1,63.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"function greet(name) { return 'Hello, ' + name + '!'; } console.log(greet('Sam'));",82,1,0.0,5.0,0,0,1,1,82.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+ai,1,async function fetchJson(url){ const res=await fetch(url); if(!res.ok) throw new Error('Network'); return res.json(); },119,1,0.0,4.526315789473684,0,0,1,0,119.0
+ai,1,"const flatten = arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten(b):b),[]);",83,1,0.0,3.6666666666666665,2,1,0,0,83.0
+ai,1,"const debounce = (fn, wait=100)=>{let t; return(...args)=>{clearTimeout(t); t=setTimeout(()=>fn(...args),wait);};};",115,1,0.0,4.466666666666667,0,0,0,0,115.0
+ai,1,"const sum = arr => arr.reduce((a,b)=>a+b,0);",44,1,0.0,2.6666666666666665,2,1,0,0,44.0
+human,0,let x = 10; let y = 20; console.log(x+y);,41,1,0.0,2.5,4,0,0,1,41.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"[1,2,3].map(function(n){ return n*3; });",40,1,0.0,3.8,2,0,1,0,40.0
+human,0,"var obj = {a:1, b:2}; for(var key in obj) if(obj.hasOwnProperty(key)) console.log(key,obj[key]);",96,1,0.0,3.5,0,0,0,1,96.0

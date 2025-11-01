@@ -1,0 +1,701 @@
+label,code
+human,"quick add function add_1(a,b){return a+b;}"
+human,"multiply */ function repeat_2(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_3(arr){return arr.filter(Boolean);}
+human,"callback function doLater_4(cb){setTimeout(cb,14);}"
+human,"parse int var n_5=parseInt('42',10); if(!isNaN(n_5)) console.log(n_5);"
+human,"reducer var a_6=[1,2,3];var s_6=a_6.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_7={k:1};for(var p in obj_7)if(obj_7.hasOwnProperty(p))console.log(p,obj_7[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_9={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_9));"
+human,spacing function greet_10(name){return 'hi '+name;}console.log(greet_10('sam'));
+human,"quick add function add_11(a,b){return a+b;}"
+human,"multiply */ function repeat_12(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_13(arr){return arr.filter(Boolean);}
+human,"callback function doLater_14(cb){setTimeout(cb,24);}"
+human,"parse int var n_15=parseInt('42',10); if(!isNaN(n_15)) console.log(n_15);"
+human,"reducer var a_16=[1,2,3];var s_16=a_16.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_17={k:1};for(var p in obj_17)if(obj_17.hasOwnProperty(p))console.log(p,obj_17[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_19={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_19));"
+human,spacing function greet_20(name){return 'hi '+name;}console.log(greet_20('sam'));
+human,"quick add function add_21(a,b){return a+b;}"
+human,"multiply */ function repeat_22(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_23(arr){return arr.filter(Boolean);}
+human,"callback function doLater_24(cb){setTimeout(cb,34);}"
+human,"parse int var n_25=parseInt('42',10); if(!isNaN(n_25)) console.log(n_25);"
+human,"reducer var a_26=[1,2,3];var s_26=a_26.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_27={k:1};for(var p in obj_27)if(obj_27.hasOwnProperty(p))console.log(p,obj_27[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_29={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_29));"
+human,spacing function greet_30(name){return 'hi '+name;}console.log(greet_30('sam'));
+human,"quick add function add_31(a,b){return a+b;}"
+human,"multiply */ function repeat_32(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_33(arr){return arr.filter(Boolean);}
+human,"callback function doLater_34(cb){setTimeout(cb,44);}"
+human,"parse int var n_35=parseInt('42',10); if(!isNaN(n_35)) console.log(n_35);"
+human,"reducer var a_36=[1,2,3];var s_36=a_36.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_37={k:1};for(var p in obj_37)if(obj_37.hasOwnProperty(p))console.log(p,obj_37[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_39={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_39));"
+human,spacing function greet_40(name){return 'hi '+name;}console.log(greet_40('sam'));
+human,"quick add function add_41(a,b){return a+b;}"
+human,"multiply */ function repeat_42(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_43(arr){return arr.filter(Boolean);}
+human,"callback function doLater_44(cb){setTimeout(cb,54);}"
+human,"parse int var n_45=parseInt('42',10); if(!isNaN(n_45)) console.log(n_45);"
+human,"reducer var a_46=[1,2,3];var s_46=a_46.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_47={k:1};for(var p in obj_47)if(obj_47.hasOwnProperty(p))console.log(p,obj_47[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_49={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_49));"
+human,spacing function greet_50(name){return 'hi '+name;}console.log(greet_50('sam'));
+human,"quick add function add_51(a,b){return a+b;}"
+human,"multiply */ function repeat_52(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_53(arr){return arr.filter(Boolean);}
+human,"callback function doLater_54(cb){setTimeout(cb,64);}"
+human,"parse int var n_55=parseInt('42',10); if(!isNaN(n_55)) console.log(n_55);"
+human,"reducer var a_56=[1,2,3];var s_56=a_56.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_57={k:1};for(var p in obj_57)if(obj_57.hasOwnProperty(p))console.log(p,obj_57[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_59={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_59));"
+human,spacing function greet_60(name){return 'hi '+name;}console.log(greet_60('sam'));
+human,"quick add function add_61(a,b){return a+b;}"
+human,"multiply */ function repeat_62(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_63(arr){return arr.filter(Boolean);}
+human,"callback function doLater_64(cb){setTimeout(cb,74);}"
+human,"parse int var n_65=parseInt('42',10); if(!isNaN(n_65)) console.log(n_65);"
+human,"reducer var a_66=[1,2,3];var s_66=a_66.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_67={k:1};for(var p in obj_67)if(obj_67.hasOwnProperty(p))console.log(p,obj_67[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_69={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_69));"
+human,spacing function greet_70(name){return 'hi '+name;}console.log(greet_70('sam'));
+human,"quick add function add_71(a,b){return a+b;}"
+human,"multiply */ function repeat_72(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_73(arr){return arr.filter(Boolean);}
+human,"callback function doLater_74(cb){setTimeout(cb,84);}"
+human,"parse int var n_75=parseInt('42',10); if(!isNaN(n_75)) console.log(n_75);"
+human,"reducer var a_76=[1,2,3];var s_76=a_76.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_77={k:1};for(var p in obj_77)if(obj_77.hasOwnProperty(p))console.log(p,obj_77[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_79={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_79));"
+human,spacing function greet_80(name){return 'hi '+name;}console.log(greet_80('sam'));
+human,"quick add function add_81(a,b){return a+b;}"
+human,"multiply */ function repeat_82(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_83(arr){return arr.filter(Boolean);}
+human,"callback function doLater_84(cb){setTimeout(cb,94);}"
+human,"parse int var n_85=parseInt('42',10); if(!isNaN(n_85)) console.log(n_85);"
+human,"reducer var a_86=[1,2,3];var s_86=a_86.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_87={k:1};for(var p in obj_87)if(obj_87.hasOwnProperty(p))console.log(p,obj_87[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_89={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_89));"
+human,spacing function greet_90(name){return 'hi '+name;}console.log(greet_90('sam'));
+human,"quick add function add_91(a,b){return a+b;}"
+human,"multiply */ function repeat_92(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_93(arr){return arr.filter(Boolean);}
+human,"callback function doLater_94(cb){setTimeout(cb,104);}"
+human,"parse int var n_95=parseInt('42',10); if(!isNaN(n_95)) console.log(n_95);"
+human,"reducer var a_96=[1,2,3];var s_96=a_96.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_97={k:1};for(var p in obj_97)if(obj_97.hasOwnProperty(p))console.log(p,obj_97[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_99={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_99));"
+human,spacing function greet_100(name){return 'hi '+name;}console.log(greet_100('sam'));
+human,"quick add function add_101(a,b){return a+b;}"
+human,"multiply */ function repeat_102(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_103(arr){return arr.filter(Boolean);}
+human,"callback function doLater_104(cb){setTimeout(cb,114);}"
+human,"parse int var n_105=parseInt('42',10); if(!isNaN(n_105)) console.log(n_105);"
+human,"reducer var a_106=[1,2,3];var s_106=a_106.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_107={k:1};for(var p in obj_107)if(obj_107.hasOwnProperty(p))console.log(p,obj_107[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_109={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_109));"
+human,spacing function greet_110(name){return 'hi '+name;}console.log(greet_110('sam'));
+human,"quick add function add_111(a,b){return a+b;}"
+human,"multiply */ function repeat_112(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_113(arr){return arr.filter(Boolean);}
+human,"callback function doLater_114(cb){setTimeout(cb,124);}"
+human,"parse int var n_115=parseInt('42',10); if(!isNaN(n_115)) console.log(n_115);"
+human,"reducer var a_116=[1,2,3];var s_116=a_116.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_117={k:1};for(var p in obj_117)if(obj_117.hasOwnProperty(p))console.log(p,obj_117[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_119={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_119));"
+human,spacing function greet_120(name){return 'hi '+name;}console.log(greet_120('sam'));
+human,"quick add function add_121(a,b){return a+b;}"
+human,"multiply */ function repeat_122(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_123(arr){return arr.filter(Boolean);}
+human,"callback function doLater_124(cb){setTimeout(cb,134);}"
+human,"parse int var n_125=parseInt('42',10); if(!isNaN(n_125)) console.log(n_125);"
+human,"reducer var a_126=[1,2,3];var s_126=a_126.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_127={k:1};for(var p in obj_127)if(obj_127.hasOwnProperty(p))console.log(p,obj_127[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_129={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_129));"
+human,spacing function greet_130(name){return 'hi '+name;}console.log(greet_130('sam'));
+human,"quick add function add_131(a,b){return a+b;}"
+human,"multiply */ function repeat_132(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_133(arr){return arr.filter(Boolean);}
+human,"callback function doLater_134(cb){setTimeout(cb,144);}"
+human,"parse int var n_135=parseInt('42',10); if(!isNaN(n_135)) console.log(n_135);"
+human,"reducer var a_136=[1,2,3];var s_136=a_136.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_137={k:1};for(var p in obj_137)if(obj_137.hasOwnProperty(p))console.log(p,obj_137[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_139={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_139));"
+human,spacing function greet_140(name){return 'hi '+name;}console.log(greet_140('sam'));
+human,"quick add function add_141(a,b){return a+b;}"
+human,"multiply */ function repeat_142(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_143(arr){return arr.filter(Boolean);}
+human,"callback function doLater_144(cb){setTimeout(cb,154);}"
+human,"parse int var n_145=parseInt('42',10); if(!isNaN(n_145)) console.log(n_145);"
+human,"reducer var a_146=[1,2,3];var s_146=a_146.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_147={k:1};for(var p in obj_147)if(obj_147.hasOwnProperty(p))console.log(p,obj_147[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_149={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_149));"
+human,spacing function greet_150(name){return 'hi '+name;}console.log(greet_150('sam'));
+human,"quick add function add_151(a,b){return a+b;}"
+human,"multiply */ function repeat_152(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_153(arr){return arr.filter(Boolean);}
+human,"callback function doLater_154(cb){setTimeout(cb,164);}"
+human,"parse int var n_155=parseInt('42',10); if(!isNaN(n_155)) console.log(n_155);"
+human,"reducer var a_156=[1,2,3];var s_156=a_156.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_157={k:1};for(var p in obj_157)if(obj_157.hasOwnProperty(p))console.log(p,obj_157[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_159={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_159));"
+human,spacing function greet_160(name){return 'hi '+name;}console.log(greet_160('sam'));
+human,"quick add function add_161(a,b){return a+b;}"
+human,"multiply */ function repeat_162(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_163(arr){return arr.filter(Boolean);}
+human,"callback function doLater_164(cb){setTimeout(cb,174);}"
+human,"parse int var n_165=parseInt('42',10); if(!isNaN(n_165)) console.log(n_165);"
+human,"reducer var a_166=[1,2,3];var s_166=a_166.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_167={k:1};for(var p in obj_167)if(obj_167.hasOwnProperty(p))console.log(p,obj_167[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_169={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_169));"
+human,spacing function greet_170(name){return 'hi '+name;}console.log(greet_170('sam'));
+human,"quick add function add_171(a,b){return a+b;}"
+human,"multiply */ function repeat_172(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_173(arr){return arr.filter(Boolean);}
+human,"callback function doLater_174(cb){setTimeout(cb,184);}"
+human,"parse int var n_175=parseInt('42',10); if(!isNaN(n_175)) console.log(n_175);"
+human,"reducer var a_176=[1,2,3];var s_176=a_176.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_177={k:1};for(var p in obj_177)if(obj_177.hasOwnProperty(p))console.log(p,obj_177[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_179={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_179));"
+human,spacing function greet_180(name){return 'hi '+name;}console.log(greet_180('sam'));
+human,"quick add function add_181(a,b){return a+b;}"
+human,"multiply */ function repeat_182(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_183(arr){return arr.filter(Boolean);}
+human,"callback function doLater_184(cb){setTimeout(cb,194);}"
+human,"parse int var n_185=parseInt('42',10); if(!isNaN(n_185)) console.log(n_185);"
+human,"reducer var a_186=[1,2,3];var s_186=a_186.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_187={k:1};for(var p in obj_187)if(obj_187.hasOwnProperty(p))console.log(p,obj_187[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_189={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_189));"
+human,spacing function greet_190(name){return 'hi '+name;}console.log(greet_190('sam'));
+human,"quick add function add_191(a,b){return a+b;}"
+human,"multiply */ function repeat_192(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_193(arr){return arr.filter(Boolean);}
+human,"callback function doLater_194(cb){setTimeout(cb,204);}"
+human,"parse int var n_195=parseInt('42',10); if(!isNaN(n_195)) console.log(n_195);"
+human,"reducer var a_196=[1,2,3];var s_196=a_196.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_197={k:1};for(var p in obj_197)if(obj_197.hasOwnProperty(p))console.log(p,obj_197[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_199={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_199));"
+human,spacing function greet_200(name){return 'hi '+name;}console.log(greet_200('sam'));
+human,"quick add function add_201(a,b){return a+b;}"
+human,"multiply */ function repeat_202(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_203(arr){return arr.filter(Boolean);}
+human,"callback function doLater_204(cb){setTimeout(cb,214);}"
+human,"parse int var n_205=parseInt('42',10); if(!isNaN(n_205)) console.log(n_205);"
+human,"reducer var a_206=[1,2,3];var s_206=a_206.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_207={k:1};for(var p in obj_207)if(obj_207.hasOwnProperty(p))console.log(p,obj_207[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_209={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_209));"
+human,spacing function greet_210(name){return 'hi '+name;}console.log(greet_210('sam'));
+human,"quick add function add_211(a,b){return a+b;}"
+human,"multiply */ function repeat_212(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_213(arr){return arr.filter(Boolean);}
+human,"callback function doLater_214(cb){setTimeout(cb,224);}"
+human,"parse int var n_215=parseInt('42',10); if(!isNaN(n_215)) console.log(n_215);"
+human,"reducer var a_216=[1,2,3];var s_216=a_216.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_217={k:1};for(var p in obj_217)if(obj_217.hasOwnProperty(p))console.log(p,obj_217[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_219={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_219));"
+human,spacing function greet_220(name){return 'hi '+name;}console.log(greet_220('sam'));
+human,"quick add function add_221(a,b){return a+b;}"
+human,"multiply */ function repeat_222(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_223(arr){return arr.filter(Boolean);}
+human,"callback function doLater_224(cb){setTimeout(cb,234);}"
+human,"parse int var n_225=parseInt('42',10); if(!isNaN(n_225)) console.log(n_225);"
+human,"reducer var a_226=[1,2,3];var s_226=a_226.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_227={k:1};for(var p in obj_227)if(obj_227.hasOwnProperty(p))console.log(p,obj_227[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_229={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_229));"
+human,spacing function greet_230(name){return 'hi '+name;}console.log(greet_230('sam'));
+human,"quick add function add_231(a,b){return a+b;}"
+human,"multiply */ function repeat_232(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_233(arr){return arr.filter(Boolean);}
+human,"callback function doLater_234(cb){setTimeout(cb,244);}"
+human,"parse int var n_235=parseInt('42',10); if(!isNaN(n_235)) console.log(n_235);"
+human,"reducer var a_236=[1,2,3];var s_236=a_236.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_237={k:1};for(var p in obj_237)if(obj_237.hasOwnProperty(p))console.log(p,obj_237[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_239={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_239));"
+human,spacing function greet_240(name){return 'hi '+name;}console.log(greet_240('sam'));
+human,"quick add function add_241(a,b){return a+b;}"
+human,"multiply */ function repeat_242(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_243(arr){return arr.filter(Boolean);}
+human,"callback function doLater_244(cb){setTimeout(cb,254);}"
+human,"parse int var n_245=parseInt('42',10); if(!isNaN(n_245)) console.log(n_245);"
+human,"reducer var a_246=[1,2,3];var s_246=a_246.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_247={k:1};for(var p in obj_247)if(obj_247.hasOwnProperty(p))console.log(p,obj_247[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_249={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_249));"
+human,spacing function greet_250(name){return 'hi '+name;}console.log(greet_250('sam'));
+human,"quick add function add_251(a,b){return a+b;}"
+human,"multiply */ function repeat_252(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_253(arr){return arr.filter(Boolean);}
+human,"callback function doLater_254(cb){setTimeout(cb,264);}"
+human,"parse int var n_255=parseInt('42',10); if(!isNaN(n_255)) console.log(n_255);"
+human,"reducer var a_256=[1,2,3];var s_256=a_256.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_257={k:1};for(var p in obj_257)if(obj_257.hasOwnProperty(p))console.log(p,obj_257[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_259={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_259));"
+human,spacing function greet_260(name){return 'hi '+name;}console.log(greet_260('sam'));
+human,"quick add function add_261(a,b){return a+b;}"
+human,"multiply */ function repeat_262(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_263(arr){return arr.filter(Boolean);}
+human,"callback function doLater_264(cb){setTimeout(cb,274);}"
+human,"parse int var n_265=parseInt('42',10); if(!isNaN(n_265)) console.log(n_265);"
+human,"reducer var a_266=[1,2,3];var s_266=a_266.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_267={k:1};for(var p in obj_267)if(obj_267.hasOwnProperty(p))console.log(p,obj_267[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_269={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_269));"
+human,spacing function greet_270(name){return 'hi '+name;}console.log(greet_270('sam'));
+human,"quick add function add_271(a,b){return a+b;}"
+human,"multiply */ function repeat_272(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_273(arr){return arr.filter(Boolean);}
+human,"callback function doLater_274(cb){setTimeout(cb,284);}"
+human,"parse int var n_275=parseInt('42',10); if(!isNaN(n_275)) console.log(n_275);"
+human,"reducer var a_276=[1,2,3];var s_276=a_276.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_277={k:1};for(var p in obj_277)if(obj_277.hasOwnProperty(p))console.log(p,obj_277[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_279={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_279));"
+human,spacing function greet_280(name){return 'hi '+name;}console.log(greet_280('sam'));
+human,"quick add function add_281(a,b){return a+b;}"
+human,"multiply */ function repeat_282(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_283(arr){return arr.filter(Boolean);}
+human,"callback function doLater_284(cb){setTimeout(cb,294);}"
+human,"parse int var n_285=parseInt('42',10); if(!isNaN(n_285)) console.log(n_285);"
+human,"reducer var a_286=[1,2,3];var s_286=a_286.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_287={k:1};for(var p in obj_287)if(obj_287.hasOwnProperty(p))console.log(p,obj_287[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_289={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_289));"
+human,spacing function greet_290(name){return 'hi '+name;}console.log(greet_290('sam'));
+human,"quick add function add_291(a,b){return a+b;}"
+human,"multiply */ function repeat_292(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_293(arr){return arr.filter(Boolean);}
+human,"callback function doLater_294(cb){setTimeout(cb,304);}"
+human,"parse int var n_295=parseInt('42',10); if(!isNaN(n_295)) console.log(n_295);"
+human,"reducer var a_296=[1,2,3];var s_296=a_296.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_297={k:1};for(var p in obj_297)if(obj_297.hasOwnProperty(p))console.log(p,obj_297[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_299={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_299));"
+human,spacing function greet_300(name){return 'hi '+name;}console.log(greet_300('sam'));
+human,"quick add function add_301(a,b){return a+b;}"
+human,"multiply */ function repeat_302(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_303(arr){return arr.filter(Boolean);}
+human,"callback function doLater_304(cb){setTimeout(cb,314);}"
+human,"parse int var n_305=parseInt('42',10); if(!isNaN(n_305)) console.log(n_305);"
+human,"reducer var a_306=[1,2,3];var s_306=a_306.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_307={k:1};for(var p in obj_307)if(obj_307.hasOwnProperty(p))console.log(p,obj_307[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_309={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_309));"
+human,spacing function greet_310(name){return 'hi '+name;}console.log(greet_310('sam'));
+human,"quick add function add_311(a,b){return a+b;}"
+human,"multiply */ function repeat_312(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_313(arr){return arr.filter(Boolean);}
+human,"callback function doLater_314(cb){setTimeout(cb,324);}"
+human,"parse int var n_315=parseInt('42',10); if(!isNaN(n_315)) console.log(n_315);"
+human,"reducer var a_316=[1,2,3];var s_316=a_316.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_317={k:1};for(var p in obj_317)if(obj_317.hasOwnProperty(p))console.log(p,obj_317[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_319={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_319));"
+human,spacing function greet_320(name){return 'hi '+name;}console.log(greet_320('sam'));
+human,"quick add function add_321(a,b){return a+b;}"
+human,"multiply */ function repeat_322(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_323(arr){return arr.filter(Boolean);}
+human,"callback function doLater_324(cb){setTimeout(cb,334);}"
+human,"parse int var n_325=parseInt('42',10); if(!isNaN(n_325)) console.log(n_325);"
+human,"reducer var a_326=[1,2,3];var s_326=a_326.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_327={k:1};for(var p in obj_327)if(obj_327.hasOwnProperty(p))console.log(p,obj_327[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_329={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_329));"
+human,spacing function greet_330(name){return 'hi '+name;}console.log(greet_330('sam'));
+human,"quick add function add_331(a,b){return a+b;}"
+human,"multiply */ function repeat_332(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_333(arr){return arr.filter(Boolean);}
+human,"callback function doLater_334(cb){setTimeout(cb,344);}"
+human,"parse int var n_335=parseInt('42',10); if(!isNaN(n_335)) console.log(n_335);"
+human,"reducer var a_336=[1,2,3];var s_336=a_336.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_337={k:1};for(var p in obj_337)if(obj_337.hasOwnProperty(p))console.log(p,obj_337[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_339={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_339));"
+human,spacing function greet_340(name){return 'hi '+name;}console.log(greet_340('sam'));
+human,"quick add function add_341(a,b){return a+b;}"
+human,"multiply */ function repeat_342(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_343(arr){return arr.filter(Boolean);}
+human,"callback function doLater_344(cb){setTimeout(cb,354);}"
+human,"parse int var n_345=parseInt('42',10); if(!isNaN(n_345)) console.log(n_345);"
+human,"reducer var a_346=[1,2,3];var s_346=a_346.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_347={k:1};for(var p in obj_347)if(obj_347.hasOwnProperty(p))console.log(p,obj_347[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_349={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_349));"
+human,spacing function greet_350(name){return 'hi '+name;}console.log(greet_350('sam'));
+human,"quick add function add_351(a,b){return a+b;}"
+human,"multiply */ function repeat_352(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_353(arr){return arr.filter(Boolean);}
+human,"callback function doLater_354(cb){setTimeout(cb,364);}"
+human,"parse int var n_355=parseInt('42',10); if(!isNaN(n_355)) console.log(n_355);"
+human,"reducer var a_356=[1,2,3];var s_356=a_356.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_357={k:1};for(var p in obj_357)if(obj_357.hasOwnProperty(p))console.log(p,obj_357[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_359={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_359));"
+human,spacing function greet_360(name){return 'hi '+name;}console.log(greet_360('sam'));
+human,"quick add function add_361(a,b){return a+b;}"
+human,"multiply */ function repeat_362(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_363(arr){return arr.filter(Boolean);}
+human,"callback function doLater_364(cb){setTimeout(cb,374);}"
+human,"parse int var n_365=parseInt('42',10); if(!isNaN(n_365)) console.log(n_365);"
+human,"reducer var a_366=[1,2,3];var s_366=a_366.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_367={k:1};for(var p in obj_367)if(obj_367.hasOwnProperty(p))console.log(p,obj_367[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_369={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_369));"
+human,spacing function greet_370(name){return 'hi '+name;}console.log(greet_370('sam'));
+human,"quick add function add_371(a,b){return a+b;}"
+human,"multiply */ function repeat_372(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_373(arr){return arr.filter(Boolean);}
+human,"callback function doLater_374(cb){setTimeout(cb,384);}"
+human,"parse int var n_375=parseInt('42',10); if(!isNaN(n_375)) console.log(n_375);"
+human,"reducer var a_376=[1,2,3];var s_376=a_376.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_377={k:1};for(var p in obj_377)if(obj_377.hasOwnProperty(p))console.log(p,obj_377[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_379={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_379));"
+human,spacing function greet_380(name){return 'hi '+name;}console.log(greet_380('sam'));
+human,"quick add function add_381(a,b){return a+b;}"
+human,"multiply */ function repeat_382(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_383(arr){return arr.filter(Boolean);}
+human,"callback function doLater_384(cb){setTimeout(cb,394);}"
+human,"parse int var n_385=parseInt('42',10); if(!isNaN(n_385)) console.log(n_385);"
+human,"reducer var a_386=[1,2,3];var s_386=a_386.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_387={k:1};for(var p in obj_387)if(obj_387.hasOwnProperty(p))console.log(p,obj_387[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_389={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_389));"
+human,spacing function greet_390(name){return 'hi '+name;}console.log(greet_390('sam'));
+human,"quick add function add_391(a,b){return a+b;}"
+human,"multiply */ function repeat_392(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_393(arr){return arr.filter(Boolean);}
+human,"callback function doLater_394(cb){setTimeout(cb,404);}"
+human,"parse int var n_395=parseInt('42',10); if(!isNaN(n_395)) console.log(n_395);"
+human,"reducer var a_396=[1,2,3];var s_396=a_396.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_397={k:1};for(var p in obj_397)if(obj_397.hasOwnProperty(p))console.log(p,obj_397[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_399={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_399));"
+human,spacing function greet_400(name){return 'hi '+name;}console.log(greet_400('sam'));
+human,"quick add function add_401(a,b){return a+b;}"
+human,"multiply */ function repeat_402(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_403(arr){return arr.filter(Boolean);}
+human,"callback function doLater_404(cb){setTimeout(cb,414);}"
+human,"parse int var n_405=parseInt('42',10); if(!isNaN(n_405)) console.log(n_405);"
+human,"reducer var a_406=[1,2,3];var s_406=a_406.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_407={k:1};for(var p in obj_407)if(obj_407.hasOwnProperty(p))console.log(p,obj_407[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_409={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_409));"
+human,spacing function greet_410(name){return 'hi '+name;}console.log(greet_410('sam'));
+human,"quick add function add_411(a,b){return a+b;}"
+human,"multiply */ function repeat_412(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_413(arr){return arr.filter(Boolean);}
+human,"callback function doLater_414(cb){setTimeout(cb,424);}"
+human,"parse int var n_415=parseInt('42',10); if(!isNaN(n_415)) console.log(n_415);"
+human,"reducer var a_416=[1,2,3];var s_416=a_416.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_417={k:1};for(var p in obj_417)if(obj_417.hasOwnProperty(p))console.log(p,obj_417[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_419={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_419));"
+human,spacing function greet_420(name){return 'hi '+name;}console.log(greet_420('sam'));
+human,"quick add function add_421(a,b){return a+b;}"
+human,"multiply */ function repeat_422(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_423(arr){return arr.filter(Boolean);}
+human,"callback function doLater_424(cb){setTimeout(cb,434);}"
+human,"parse int var n_425=parseInt('42',10); if(!isNaN(n_425)) console.log(n_425);"
+human,"reducer var a_426=[1,2,3];var s_426=a_426.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_427={k:1};for(var p in obj_427)if(obj_427.hasOwnProperty(p))console.log(p,obj_427[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*4;});"
+human,"store json var json_429={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_429));"
+human,spacing function greet_430(name){return 'hi '+name;}console.log(greet_430('sam'));
+human,"quick add function add_431(a,b){return a+b;}"
+human,"multiply */ function repeat_432(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_433(arr){return arr.filter(Boolean);}
+human,"callback function doLater_434(cb){setTimeout(cb,444);}"
+human,"parse int var n_435=parseInt('42',10); if(!isNaN(n_435)) console.log(n_435);"
+human,"reducer var a_436=[1,2,3];var s_436=a_436.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_437={k:1};for(var p in obj_437)if(obj_437.hasOwnProperty(p))console.log(p,obj_437[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*5;});"
+human,"store json var json_439={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_439));"
+human,spacing function greet_440(name){return 'hi '+name;}console.log(greet_440('sam'));
+human,"quick add function add_441(a,b){return a+b;}"
+human,"multiply */ function repeat_442(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_443(arr){return arr.filter(Boolean);}
+human,"callback function doLater_444(cb){setTimeout(cb,454);}"
+human,"parse int var n_445=parseInt('42',10); if(!isNaN(n_445)) console.log(n_445);"
+human,"reducer var a_446=[1,2,3];var s_446=a_446.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_447={k:1};for(var p in obj_447)if(obj_447.hasOwnProperty(p))console.log(p,obj_447[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*6;});"
+human,"store json var json_449={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_449));"
+human,spacing function greet_450(name){return 'hi '+name;}console.log(greet_450('sam'));
+human,"quick add function add_451(a,b){return a+b;}"
+human,"multiply */ function repeat_452(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_453(arr){return arr.filter(Boolean);}
+human,"callback function doLater_454(cb){setTimeout(cb,464);}"
+human,"parse int var n_455=parseInt('42',10); if(!isNaN(n_455)) console.log(n_455);"
+human,"reducer var a_456=[1,2,3];var s_456=a_456.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_457={k:1};for(var p in obj_457)if(obj_457.hasOwnProperty(p))console.log(p,obj_457[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*7;});"
+human,"store json var json_459={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_459));"
+human,spacing function greet_460(name){return 'hi '+name;}console.log(greet_460('sam'));
+human,"quick add function add_461(a,b){return a+b;}"
+human,"multiply */ function repeat_462(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_463(arr){return arr.filter(Boolean);}
+human,"callback function doLater_464(cb){setTimeout(cb,474);}"
+human,"parse int var n_465=parseInt('42',10); if(!isNaN(n_465)) console.log(n_465);"
+human,"reducer var a_466=[1,2,3];var s_466=a_466.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_467={k:1};for(var p in obj_467)if(obj_467.hasOwnProperty(p))console.log(p,obj_467[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*8;});"
+human,"store json var json_469={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_469));"
+human,spacing function greet_470(name){return 'hi '+name;}console.log(greet_470('sam'));
+human,"quick add function add_471(a,b){return a+b;}"
+human,"multiply */ function repeat_472(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_473(arr){return arr.filter(Boolean);}
+human,"callback function doLater_474(cb){setTimeout(cb,484);}"
+human,"parse int var n_475=parseInt('42',10); if(!isNaN(n_475)) console.log(n_475);"
+human,"reducer var a_476=[1,2,3];var s_476=a_476.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_477={k:1};for(var p in obj_477)if(obj_477.hasOwnProperty(p))console.log(p,obj_477[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*9;});"
+human,"store json var json_479={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_479));"
+human,spacing function greet_480(name){return 'hi '+name;}console.log(greet_480('sam'));
+human,"quick add function add_481(a,b){return a+b;}"
+human,"multiply */ function repeat_482(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_483(arr){return arr.filter(Boolean);}
+human,"callback function doLater_484(cb){setTimeout(cb,494);}"
+human,"parse int var n_485=parseInt('42',10); if(!isNaN(n_485)) console.log(n_485);"
+human,"reducer var a_486=[1,2,3];var s_486=a_486.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_487={k:1};for(var p in obj_487)if(obj_487.hasOwnProperty(p))console.log(p,obj_487[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*2;});"
+human,"store json var json_489={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_489));"
+human,spacing function greet_490(name){return 'hi '+name;}console.log(greet_490('sam'));
+human,"quick add function add_491(a,b){return a+b;}"
+human,"multiply */ function repeat_492(s,n){var out='';for(var j=0;j<n;j++)out+=s;return out;}"
+human,filter truthy function strip_493(arr){return arr.filter(Boolean);}
+human,"callback function doLater_494(cb){setTimeout(cb,504);}"
+human,"parse int var n_495=parseInt('42',10); if(!isNaN(n_495)) console.log(n_495);"
+human,"reducer var a_496=[1,2,3];var s_496=a_496.reduce(function(acc,x){return acc+x;},0);"
+human,"object helper var obj_497={k:1};for(var p in obj_497)if(obj_497.hasOwnProperty(p))console.log(p,obj_497[p]);"
+human,"anonymous map [1,2,3].map(function(n){return n*3;});"
+human,"store json var json_499={a:1,b:2};if(typeof localStorage!=='undefined')localStorage.setItem('d',JSON.stringify(json_499));"
+human,spacing function greet_500(name){return 'hi '+name;}console.log(greet_500('sam'));
+ai,"const sum_1 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_2(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_3=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_4=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_5=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_5(b):b),[]);"
+ai,const safeParse_6=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_7=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_8=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_8(50);"
+ai,class Counter_9{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_10=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_11 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_12(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_13=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_14=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_15=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_15(b):b),[]);"
+ai,const safeParse_16=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_17=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_18=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_18(50);"
+ai,class Counter_19{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_20=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_21 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_22(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_23=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_24=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_25=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_25(b):b),[]);"
+ai,const safeParse_26=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_27=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_28=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_28(50);"
+ai,class Counter_29{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_30=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_31 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_32(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_33=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_34=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_35=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_35(b):b),[]);"
+ai,const safeParse_36=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_37=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_38=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_38(50);"
+ai,class Counter_39{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_40=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_41 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_42(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_43=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_44=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_45=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_45(b):b),[]);"
+ai,const safeParse_46=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_47=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_48=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_48(50);"
+ai,class Counter_49{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_50=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_51 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_52(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_53=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_54=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_55=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_55(b):b),[]);"
+ai,const safeParse_56=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_57=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_58=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_58(50);"
+ai,class Counter_59{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_60=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_61 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_62(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_63=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_64=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_65=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_65(b):b),[]);"
+ai,const safeParse_66=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_67=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_68=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_68(50);"
+ai,class Counter_69{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_70=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_71 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_72(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_73=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_74=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_75=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_75(b):b),[]);"
+ai,const safeParse_76=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_77=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_78=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_78(50);"
+ai,class Counter_79{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_80=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_81 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_82(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_83=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_84=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_85=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_85(b):b),[]);"
+ai,const safeParse_86=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_87=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_88=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_88(50);"
+ai,class Counter_89{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_90=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_91 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_92(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_93=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_94=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_95=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_95(b):b),[]);"
+ai,const safeParse_96=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_97=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_98=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_98(50);"
+ai,class Counter_99{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_100=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_101 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_102(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_103=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_104=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_105=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_105(b):b),[]);"
+ai,const safeParse_106=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_107=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_108=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_108(50);"
+ai,class Counter_109{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_110=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_111 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_112(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_113=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_114=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_115=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_115(b):b),[]);"
+ai,const safeParse_116=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_117=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_118=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_118(50);"
+ai,class Counter_119{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_120=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_121 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_122(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_123=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_124=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_125=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_125(b):b),[]);"
+ai,const safeParse_126=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_127=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_128=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_128(50);"
+ai,class Counter_129{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_130=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_131 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_132(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_133=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_134=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_135=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_135(b):b),[]);"
+ai,const safeParse_136=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_137=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_138=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_138(50);"
+ai,class Counter_139{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_140=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_141 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_142(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_143=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_144=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_145=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_145(b):b),[]);"
+ai,const safeParse_146=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_147=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_148=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_148(50);"
+ai,class Counter_149{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_150=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_151 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_152(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_153=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_154=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_155=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_155(b):b),[]);"
+ai,const safeParse_156=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_157=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_158=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_158(50);"
+ai,class Counter_159{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_160=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_161 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_162(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_163=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_164=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_165=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_165(b):b),[]);"
+ai,const safeParse_166=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_167=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_168=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_168(50);"
+ai,class Counter_169{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_170=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_171 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_172(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_173=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_174=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_175=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_175(b):b),[]);"
+ai,const safeParse_176=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_177=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_178=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_178(50);"
+ai,class Counter_179{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_180=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_181 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_182(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_183=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_184=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_185=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_185(b):b),[]);"
+ai,const safeParse_186=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_187=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_188=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_188(50);"
+ai,class Counter_189{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_190=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
+ai,"const sum_191 = arr => arr.reduce((a,b)=>a+b,0);"
+ai,async function fetchJson_192(url){const res=await fetch(url);if(!res.ok)throw new Error('Network');return res.json();}
+ai,"const debounce_193=(fn,wait=100)=>{let t;return(...args)=>{clearTimeout(t);t=setTimeout(()=>fn(...args),wait);};};"
+ai,"const map_194=(items,key='id')=>items.reduce((acc,it)=>(acc[it[key]]=it,acc),{});"
+ai,"const flatten_195=arr=>arr.reduce((a,b)=>a.concat(Array.isArray(b)?flatten_195(b):b),[]);"
+ai,const safeParse_196=s=>{try{return JSON.parse(s);}catch(e){return null;}};
+ai,const isEmail_197=s=>/^[^@\s]+@[^\s]+\.[^\s]+$/.test(s);
+ai,"const timeout_198=ms=>new Promise(r=>setTimeout(r,ms)); await timeout_198(50);"
+ai,class Counter_199{constructor(){this.count=0}inc(){this.count+=1;return this.count}}
+ai,"const compose_200=(...fns)=>x=>fns.reduceRight((v,f)=>f(v),x);"
