@@ -70,21 +70,6 @@ Our goal is to promote authentic learning and fair coding practices while provid
 
 ---
 
-## 🏁 Demo Pitch Summary
-
-> “OG CODE is an AI-driven coding platform that not only tests your skill but also validates your authenticity.  
-> It detects AI-written code, promotes fair learning, and can even serve as a code authenticity API for tech companies.”
-
----
-
-## 🧩 Contributors
-
-- **Team Void** – Hackathon Project 2025  
-  - Backend Developer – .NET  
-  - AI Engineer – FastAPI & Model Training  
-  - Frontend Developer – UI/UX  
-
----
 
 
 
